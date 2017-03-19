@@ -1,4 +1,4 @@
-[**Home**](https://github.com/Robbilie/TextAnalytics/wiki)
+[**Home**](https://github.com/Robbilie/TextAnalytics/wiki/Home)
 
 [**Introduction**](https://github.com/Robbilie/TextAnalytics/wiki/Introduction)
 
