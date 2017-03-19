@@ -8,7 +8,7 @@ In the next stage I would then split on tabs, parse index and score and set thos
 
 What follows are several stages of the same type, a comparator stage which takes a comparator class as argument and a name under which you can find the result in the output filed of the GoldSentences type.
 
-The last stage provides some form of output, it calculates the f-measure using the FMeasureCalculator class and outputs it for each result set.
+The last stage provides some form of output, it calculates the f-measure using the FMeasureCalculator class and outputs it for each result set. The similarity of the two sentences is split into three categories, negative, neutral, positive, all three having an equally sized range in 0 to 5.
 
 # Baseline
 The Half Comparator, which simply returns 50% similarity yielded a f-measure of about 40% which will be used as a baseline to compare against. The value the comparators return is between 0 and 1, to get a percentage value you therefore have to multiply the value by 100.
