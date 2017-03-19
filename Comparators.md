@@ -1,5 +1,5 @@
 ### Note:
-Most complex comparators use external libraries ([Simmetrics](https://github.com/Simmetrics/simmetrics/) is an awesome library) so the focus of this project lies within the implementation of the whole system based on DKPro so if you are interested in how the comparing mechanisms work, feel free to read up on those in the java docs of said library or search for the respective names to find reference implementations.
+Most complex comparators use external libraries ([Simmetrics](https://github.com/Simmetrics/simmetrics/) is an awesome library) so the focus of this project lies within the implementation of the whole system based on DKPro so if you are interested in how the comparing mechanisms work, feel free to read up on those in the java docs of said library or search for the respective names to find reference implementations. A comparator returns a value between 0f and 5f.
 
 ### Min
 Simply returns 0f as the similarity.
