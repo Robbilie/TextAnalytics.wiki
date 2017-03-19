@@ -12,3 +12,6 @@ The last stage provides some form of output, it calculates the f-measure using t
 
 # Baseline
 The Half Comparator, which simply returns 50% similarity yielded a f-measure of about 40% which will be used as a baseline to compare against. The value the comparators return is between 0 and 1, to get a percentage value you therefore have to multiply the value by 100.
+
+# Output
+The output, which can be found in the console, is a list of the names of the comparator stages you set followed by the f-measure, a value between 0f and 1f. Currently there are several stages included, although they all don't perform all that well compared to the baseline.
