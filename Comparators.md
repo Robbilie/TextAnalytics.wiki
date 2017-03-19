@@ -1,15 +1,15 @@
-# Min
+## Min
 
-# Max
+## Max
 
-# Half
+## Half
 
-# Random
+## Random
 
-# Exact Match
+## Exact Match
 
-# Sub String
+## Sub String
 
-# Word Count
+## Word Count
 
-# Levenshtein
+## Levenshtein
