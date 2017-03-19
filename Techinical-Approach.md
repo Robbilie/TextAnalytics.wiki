@@ -1,0 +1,11 @@
+# What software is being used here?
+The project at its core is based on DKPro and Apache UIMA. The data is processed in a pipeline with several stages. For my text comparators I chose to use external packages which provided different algorithms.
+
+# Structure of the pipeline
+The initial stage of the pipeline is a reader which reads two different files, one containing the two sentences to be compared seperated by a tab, the other one containing the gold similarity score. To seperate the reader from the splitting I chose to set the document text to `<index>\t<score>\t<sentence1>\t<sentence2>`.
+
+In the next stage I would then split on tabs, parse index and score and set those on the GoldSentences type for that document. I would do the same with the two sentences after lowercasing everything and stripping non-alphanumeric characters (excluding spaces…).
+
+What follows are several stages of the same type, a comparator stage which takes a comparator class as argument and a name under which you can find the result in the output filed of the GoldSentences type.
+
+The last stage provides some form of output, it calculates the f-measure using the FMeasureCalculator class and outputs it for each result set.
