@@ -1,9 +1,9 @@
-[Home](https://github.com/Robbilie/TextAnalytics/wiki)
+[**Home**](https://github.com/Robbilie/TextAnalytics/wiki)
 
-[Introduction](https://github.com/Robbilie/TextAnalytics/wiki/Introduction)
+[**Introduction**](https://github.com/Robbilie/TextAnalytics/wiki/Introduction)
 
-[Technical Approach](https://github.com/Robbilie/TextAnalytics/wiki/Technical-Approach)
+[**Technical Approach**](https://github.com/Robbilie/TextAnalytics/wiki/Technical-Approach)
 
-[Comparators](https://github.com/Robbilie/TextAnalytics/wiki/Comparators)
+[**Comparators**](https://github.com/Robbilie/TextAnalytics/wiki/Comparators)
 
-[How To](https://github.com/Robbilie/TextAnalytics/wiki/How-To)
+[**How To**](https://github.com/Robbilie/TextAnalytics/wiki/How-To)
